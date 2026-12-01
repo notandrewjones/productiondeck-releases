@@ -7,6 +7,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>ProductionDeck updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.6.2</title>
+      <pubDate>Tue, 01 Dec 2026 02:56:30 GMT</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>1.6.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://updates.productiondeck.io/changelog.html</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>ProductionDeck 1.6.2</title><style>:root { color-scheme: light dark; }
+body { font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+       margin: 0; padding: 4px 14px 14px; color: #1d1d1f; background: transparent; }
+h2 { font-size: 15px; margin: 18px 0 2px; }
+h2 .date { font-weight: normal; color: #6e6e73; font-size: 12px; margin-left: 6px; }
+h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #6e6e73; margin: 14px 0 4px; }
+ul { margin: 4px 0; padding-left: 18px; }
+li { margin: 3px 0; }
+p { margin: 6px 0; }
+code { font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; }
+a { color: #0066cc; }
+@media (prefers-color-scheme: dark) {
+  body { color: #f5f5f7; }
+  h2 .date, h3 { color: #a1a1a6; }
+  a { color: #4ea1ff; }
+}</style></head><body><h2>1.6.2<span class="date">2026-11-30</span></h2><h3>Changed</h3><ul><li><strong>YouTube branding follows YouTube's brand rules.</strong> The YouTube Live card's header shows YouTube's own logo, linked to the broadcast on youtube.com. Chat marks YouTube messages with YouTube's icon, drawn from YouTube's published files instead of a recolored copy.</li></ul><h3>Removed</h3><ul><li><strong>YouTube: "Use your own Google Cloud project" is gone.</strong> YouTube allows one API project per app, so every copy signs in through ProductionDeck's. If you had saved your own client, ProductionDeck removes it, signs that account out at Google, and asks you to connect YouTube again.</li></ul></body></html>
+]]></description>
+      <enclosure url="https://github.com/notandrewjones/productiondeck-releases/releases/download/v1.6.2/ProductionDeck-1.6.2.zip" length="13375088" type="application/octet-stream" sparkle:edSignature="0IE8y4E+jwrjHPzKsXt1TCNkFNJMx91QJbykBenFbhTX50Ky3fuwacA7FPZdOesDlPcfWPzqXd5stH/5BI2uCQ=="></enclosure>
+    </item>
+    <item>
       <title>Version 1.6.1</title>
       <pubDate>Sun, 15 Nov 2026 16:44:04 GMT</pubDate>
       <sparkle:version>48</sparkle:version>
@@ -245,6 +271,6 @@ a { color: #0066cc; }
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: vBiHOWlb2/SfFzwvVIFZ+sVLntmji4XRVXQrNk28sscUDzjYHCiy3fmkY84w87YltVF0tglcC3xTqxtq4xKXCw==
-length: 59129
+edSignature: XmoDXf4S5qhz2abGu8J5edrb3xbGQnZLzpHAL5milYD4krdE7nvMKIj61xRlUHa9x5N/I0Vq4af4eO8jpabkCQ==
+length: 61456
 -->
