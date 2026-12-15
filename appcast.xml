@@ -7,6 +7,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>ProductionDeck updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.7.2</title>
+      <pubDate>Tue, 15 Dec 2026 22:31:40 GMT</pubDate>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://updates.productiondeck.io/changelog.html</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>ProductionDeck 1.7.2</title><style>:root { color-scheme: light dark; }
+body { font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+       margin: 0; padding: 4px 14px 14px; color: #1d1d1f; background: transparent; }
+h2 { font-size: 15px; margin: 18px 0 2px; }
+h2 .date { font-weight: normal; color: #6e6e73; font-size: 12px; margin-left: 6px; }
+h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #6e6e73; margin: 14px 0 4px; }
+ul { margin: 4px 0; padding-left: 18px; }
+li { margin: 3px 0; }
+p { margin: 6px 0; }
+code { font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; }
+a { color: #0066cc; }
+@media (prefers-color-scheme: dark) {
+  body { color: #f5f5f7; }
+  h2 .date, h3 { color: #a1a1a6; }
+  a { color: #4ea1ff; }
+}</style></head><body><h2>1.7.2<span class="date">2026-12-15</span></h2><h3>Added</h3><ul><li>Apple Music card: follows the Music app on this Mac, the way the Spotify card follows Spotify. Title, artist, album, artwork and a live playhead. With control turned on: play/pause, next, previous, scrubbing, volume and Fade &amp; Pause. It's its own card and integration, so it can sit beside the Spotify card. Everything, artwork included, comes from the Music app itself, with no Apple ID and no internet. Its controls can go on Hot Buttons and in cues (module Apple Music).</li></ul><h3>Changed</h3><ul><li>Spotify and Apple Music now share their player code. Spotify works as before; its scripts now take turns with Apple Music's on one queue.</li><li>The privacy policy (1.13) and terms (1.6) name Apple Music and describe the Automation permission the Spotify and Apple Music cards ask for.</li></ul><h3>Fixed</h3><ul><li>The SPL meter and LTC timecode input now open audio interfaces with more than two input channels, such as a Scarlett Solo 4th Gen, which before wouldn't start.</li><li>When an audio input can't start, the SPL meter and LTC status now say why: the CoreAudio error and the sample rate and channel count tried. The LTC log records it once rather than on every retry.</li></ul></body></html>
+]]></description>
+      <enclosure url="https://github.com/notandrewjones/productiondeck-releases/releases/download/v1.7.2/ProductionDeck-1.7.2.zip" length="13546303" type="application/octet-stream" sparkle:edSignature="qDP1mjnsPf4codhdckuWOvyTHZ69R3yWjPIMfXHt9cGVeD3gGxca2HwLhI675Kwk1X5exfpn7jYjtt230upuBA=="></enclosure>
+    </item>
+    <item>
       <title>Version 1.7.1</title>
       <pubDate>Tue, 15 Dec 2026 21:44:19 GMT</pubDate>
       <sparkle:version>51</sparkle:version>
@@ -323,6 +349,6 @@ a { color: #0066cc; }
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RSaXjA0xmbMaq1XDb3oY3QYcgVnv7sCkVF5PxM2g8Jgw+1xIqkd6jRr+jKHaLvaK1zKc2ad3xco/4ahr3r1JBA==
-length: 66471
+edSignature: UivVBCV8OtvTnQa8Hh5eYuwKJv6JC8Szvg+mCe3AzLsAI4fs/YzJ/64WQFTi2TB7KZYJzi308FSuUrCszgNnAA==
+length: 69385
 -->
