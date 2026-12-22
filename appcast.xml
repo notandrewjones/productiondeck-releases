@@ -7,6 +7,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>ProductionDeck updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.7.4</title>
+      <pubDate>Tue, 22 Dec 2026 05:06:35 GMT</pubDate>
+      <sparkle:version>54</sparkle:version>
+      <sparkle:shortVersionString>1.7.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://updates.productiondeck.io/changelog.html</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>ProductionDeck 1.7.4</title><style>:root { color-scheme: light dark; }
+body { font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+       margin: 0; padding: 4px 14px 14px; color: #1d1d1f; background: transparent; }
+h2 { font-size: 15px; margin: 18px 0 2px; }
+h2 .date { font-weight: normal; color: #6e6e73; font-size: 12px; margin-left: 6px; }
+h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #6e6e73; margin: 14px 0 4px; }
+ul { margin: 4px 0; padding-left: 18px; }
+li { margin: 3px 0; }
+p { margin: 6px 0; }
+code { font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; }
+a { color: #0066cc; }
+@media (prefers-color-scheme: dark) {
+  body { color: #f5f5f7; }
+  h2 .date, h3 { color: #a1a1a6; }
+  a { color: #4ea1ff; }
+}</style></head><body><h2>1.7.4<span class="date">2026-12-21</span></h2><h3>Added</h3><ul><li>Auto-Tune has its own screen, Tools → Auto-Tune, in place of Song Keys in Automations. A five-step guide walks through the whole setup: pick the MIDI port, choose the program numbers, set up the snapshots in Waves SuperRack (using the names in Waves' own MIDI guide), check each key, and turn it on. Each key sends its own Program Change, counting up from a starting program number.</li><li>A key check: send one key at a time and watch SuperRack follow, with Return to send and the arrow keys to move. Each key shows whether it sent. If SuperRack lands one snapshot off, One Lower or One Higher moves every key.</li><li>A board of all 24 keys showing what each sends and which key is recalled now.</li><li>Setup puts Key Down, Key Up and Off on the Hot Buttons card (you can switch this off). Key Down and Key Up follow a key change mid-song, a half step at a time; Off takes the tuning out by hand.</li><li>Add a song key to a Planning Center item: right-click it → Add Song Key to This Item. The key is kept in ProductionDeck for that plan (Planning Center isn't changed) and shows as an outlined key badge. It works on items that aren't songs in Planning Center too.</li></ul><h3>Changed</h3><ul><li>Auto-Tune has its own on/off switch, separate from the Automations master switch.</li><li>Auto-Tune's key cues no longer crowd the Cues &amp; Buttons library; they're managed on the Auto-Tune screen.</li><li>Custom keys (keys or scales such as B mixolydian) are now a Custom Keys section on the Auto-Tune screen, and say the text has to match the key as it's chosen in Planning Center.</li><li>Key cues you set up by hand keep working. Set Up Again on the Auto-Tune screen switches them to the new Program Change layout.</li></ul></body></html>
+]]></description>
+      <enclosure url="https://github.com/notandrewjones/productiondeck-releases/releases/download/v1.7.4/ProductionDeck-1.7.4.zip" length="13864334" type="application/octet-stream" sparkle:edSignature="S6BFtgViQPDUFFxEd4EpX4mQv56TrlWa5at5Ta/cSUHDlQxLub8RSiHrh/B22CW2paoSEL9Y9T3anmZugnbOAQ=="></enclosure>
+    </item>
+    <item>
       <title>Version 1.7.3</title>
       <pubDate>Tue, 22 Dec 2026 02:02:05 GMT</pubDate>
       <sparkle:version>53</sparkle:version>
@@ -375,6 +401,6 @@ a { color: #0066cc; }
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 47Skn+h3tiAe973Sg7/Z/F3+WefwSPHqFGbHskkCGzzQtEBklDlawBy5IlSHo6VgCNnCvcdW+mq0p5jPXOzrCA==
-length: 72406
+edSignature: FLNGCfGs0oxDG3b3Z0LBq2pWyKWZZcgNdt+mBNiMp/a+Wq+uY4bNY2FxXcTaj5WUiynS5bb8uCa5975ZXOqkCg==
+length: 75856
 -->
