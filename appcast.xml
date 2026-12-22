@@ -7,6 +7,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>ProductionDeck updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.7.5</title>
+      <pubDate>Tue, 22 Dec 2026 05:33:15 GMT</pubDate>
+      <sparkle:version>55</sparkle:version>
+      <sparkle:shortVersionString>1.7.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://updates.productiondeck.io/changelog.html</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>ProductionDeck 1.7.5</title><style>:root { color-scheme: light dark; }
+body { font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+       margin: 0; padding: 4px 14px 14px; color: #1d1d1f; background: transparent; }
+h2 { font-size: 15px; margin: 18px 0 2px; }
+h2 .date { font-weight: normal; color: #6e6e73; font-size: 12px; margin-left: 6px; }
+h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #6e6e73; margin: 14px 0 4px; }
+ul { margin: 4px 0; padding-left: 18px; }
+li { margin: 3px 0; }
+p { margin: 6px 0; }
+code { font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; }
+a { color: #0066cc; }
+@media (prefers-color-scheme: dark) {
+  body { color: #f5f5f7; }
+  h2 .date, h3 { color: #a1a1a6; }
+  a { color: #4ea1ff; }
+}</style></head><body><h2>1.7.5<span class="date">2026-12-21</span></h2><h3>Added</h3><ul><li>Add an automation to a Planning Center item: right-click it → Add Automation to This Item and tick any cue from your library. The item fires it when it starts, in that plan, while Automations are on. The item's ⚡ chip lists its cues and can take them off.</li><li>The Planning Center card shows a spinner and "Loading plan…" while a plan you picked loads, so the previous plan can't be mistaken for it. A service being timed keeps its timing header.</li></ul><h3>Fixed</h3><ul><li>The dashboard opens on the plan with the soonest upcoming service. A plan spanning several weeks (such as a youth "semester break" plan) no longer outranks this Sunday's, and plans with no items are passed over while an upcoming plan has items.</li><li>After Turn Off Automations for This Item, the item's menu now offers Turn On Automations for This Item instead of offering Turn Off again.</li><li>Add Song Key to This Item is always on a Planning Center item's menu. Before Auto-Tune is set up, it says so and opens Set Up Auto-Tune.</li><li>The small plan spinner in the top bar stays on until the plan's items have loaded, not just the plan list.</li></ul></body></html>
+]]></description>
+      <enclosure url="https://github.com/notandrewjones/productiondeck-releases/releases/download/v1.7.5/ProductionDeck-1.7.5.zip" length="13907975" type="application/octet-stream" sparkle:edSignature="/M3Bj9jnqE6oj2QfWulGVbP64NQAmdtyPIxabMdoU2aY0HWszF2yaHNE+w8yG8go66OnaDAF+5u4u0e0wVWvCA=="></enclosure>
+    </item>
+    <item>
       <title>Version 1.7.4</title>
       <pubDate>Tue, 22 Dec 2026 05:06:35 GMT</pubDate>
       <sparkle:version>54</sparkle:version>
@@ -372,35 +398,8 @@ a { color: #0066cc; }
 ]]></description>
       <enclosure url="https://github.com/notandrewjones/productiondeck-releases/releases/download/v1.5.0-rc2/ProductionDeck-1.5.0-rc2.zip" length="9747445" type="application/octet-stream" sparkle:edSignature="OxMVMCk+RvAxW0La5jeN5MGvFq8b5ZV7tmQCGujX/u3ZOUcSasKBVIMoes2i6KnXJhfF9r9oZW0lxApRq8iTCg=="></enclosure>
     </item>
-    <item>
-      <title>Version 1.5.0-rc1</title>
-      <pubDate>Sun, 25 Oct 2026 22:44:45 GMT</pubDate>
-      <sparkle:version>40</sparkle:version>
-      <sparkle:shortVersionString>1.5.0-rc1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://updates.productiondeck.io/changelog.html</sparkle:fullReleaseNotesLink>
-      <sparkle:channel>beta</sparkle:channel>
-      <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>ProductionDeck 1.5.0-rc1</title><style>:root { color-scheme: light dark; }
-body { font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
-       margin: 0; padding: 4px 14px 14px; color: #1d1d1f; background: transparent; }
-h2 { font-size: 15px; margin: 18px 0 2px; }
-h2 .date { font-weight: normal; color: #6e6e73; font-size: 12px; margin-left: 6px; }
-h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #6e6e73; margin: 14px 0 4px; }
-ul { margin: 4px 0; padding-left: 18px; }
-li { margin: 3px 0; }
-p { margin: 6px 0; }
-code { font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; }
-a { color: #0066cc; }
-@media (prefers-color-scheme: dark) {
-  body { color: #f5f5f7; }
-  h2 .date, h3 { color: #a1a1a6; }
-  a { color: #4ea1ff; }
-}</style></head><body><h2>1.5.0-rc1<span class="date">2026-10-25</span></h2><p>Beta build for testing in-app updates. It includes everything listed under Unreleased above. Install it from the DMG, then turn on beta updates for this Mac: <code>defaults write tv.clawson.productiondeck updates.allowBeta -bool YES</code>.</p><h3>Added</h3><ul><li><strong>In-app updates.</strong> ProductionDeck checks for new versions, shows what's new, and installs them when you choose (see Unreleased).</li></ul></body></html>
-]]></description>
-      <enclosure url="https://github.com/notandrewjones/productiondeck-releases/releases/download/v1.5.0-rc1/ProductionDeck-1.5.0-rc1.zip" length="9747441" type="application/octet-stream" sparkle:edSignature="r2ESxCFyHlP6CJ9MapAtYkIips7h8loGCIy6nOW1V3phM8jhcUqmRLsXAPC1/obGEyGQ90SeJoIdZxiwJIisBQ=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FLNGCfGs0oxDG3b3Z0LBq2pWyKWZZcgNdt+mBNiMp/a+Wq+uY4bNY2FxXcTaj5WUiynS5bb8uCa5975ZXOqkCg==
-length: 75856
+edSignature: 8huniVEhoyqeu6WiQK1l2Od9dcsaUIAB81OxN0b8/s9QYz44ZV0vQjPhdT/PfgJYHsIEuLJuKgko+ilOXDzKDw==
+length: 76536
 -->
